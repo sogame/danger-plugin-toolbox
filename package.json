@@ -87,7 +87,7 @@
     "inquirer": "^14.3.1",
     "jest": "^30.5.2",
     "lint-staged": "^17.6.3",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "release-it": "^21.1.3"
   }
 }

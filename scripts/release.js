@@ -30,7 +30,7 @@ const incVersion = (curVersion, type) => {
 
 const questions = [
   {
-    type: 'list',
+    type: 'select',
     name: 'version',
     message: 'What version do you want to release?',
     choices: ['patch', 'minor', 'major', 'pre-release'].map((choice) => ({

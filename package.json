@@ -86,7 +86,7 @@
     "husky": "^9.1.7",
     "inquirer": "^16.0.1",
     "jest": "^30.5.2",
-    "lint-staged": "^17.7.0",
+    "lint-staged": "^17.7.1",
     "prettier": "^3.10.3",
     "release-it": "^21.3.0"
   }
